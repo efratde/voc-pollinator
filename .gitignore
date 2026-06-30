@@ -1,0 +1,10 @@
+data/*.csv
+data/*.rds
+data/*.RData
+.DS_Store
+.RData
+.Rhistory
+rsconnect/
+
+_synth/
+_real_data_backup/

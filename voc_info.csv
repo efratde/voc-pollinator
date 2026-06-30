@@ -1,0 +1,324 @@
+VOC,Class
+(-)-Cedrene,Sesquiterpenoids
+(-)-Isopinocampheol,Monoterpenoids
+(-)-Trachelogenin,Others
+(.+/-.)-Eldanolide,Others
+(+-)-alpha-Pinene,Monoterpenoids
+(+-)-Myrtenol,Monoterpenoids
+"(+-)-trans-p-Menthan-1,8-dien-5-acetate",Monoterpenoids
+(+)-beta-Caryophyllene,Sesquiterpenoids
+"(10E,12Z)-Octadecadienoic acid methyl ester",Fatty acid derivatives
+"(1E,3E)-1-chlorohepta-1,3-diene",Others
+"(1S,3R,5S)-2(10)-Pinen-3-ol",Monoterpenoids
+(2-Azidoethenyl)benzene,Benzenoids
+"(2-Pentyl-1,3-dioxolan-2-yl)acetaldehyde",Others
+(2-Propenyloxy)methylcyclopropane,Others
+(2E)-Decenal,GLVs
+"(2S,3R)-3-hydroxy-2-methylpentanoic acid",Fatty acid derivatives
+"(3E,5E,7E)-1,3,5,7-Nonatetraene",Others
+"(3E,6Z)-3,7,11-trimethyldodeca-1,3,6,10-tetraene",Sesquiterpenoids
+(3e)-Hexen-1-ol acetate,Fatty acid derivatives
+"(3Z)-3-methylnona-1,3-diene",Others
+"(5E)-3,3,5-TRIMETHYL-1,5-HEPTADIENE",Others
+(E)-2-Octenal,GLVs
+(E)-2-Pentenal,Ketones
+(E)-oct-2-enal,GLVs
+(S)-(-)-2-Methylamino Propan-1-ol,Others
+(S)-1-p-Tolyl-1-propanol,Benzenoids
+(S)-5-Ethylfuran-2(5H)-one,Others
+"(S*,S*)-2-Hydroxy(4-methoxy-2-trimethylsilylphenyl)methyl-1-cycloheptanone",Others
+"(Z,E)and(E,E)-3,5-octadien-2-one",Ketones
+"(Z)-1,5-Octadien-3-ol",Fatty acid derivatives
+(Z)-2-Penten-1-ol,GLVs
+(Z)-3-Hexenal,GLVs
+"[(3aS,6aR)-Octahydrocyclopenta[c]pyrrol-3a-ylmethylamine dihydrobromide",Others
+1-(Hydroxymethyl)-3-[2-(trimethylsilyl)ethynyl]cyclopropane,Alkane
+1-Chloroethyl acetate,Fatty acid derivatives
+"1-Cyclohexene-1,2-dicarboximide, N-methyl-",Fatty acid derivatives
+1-Decene,Others
+1-Dodecanol,Fatty acid derivatives
+"1-Heptene, 6-iodo-",Others
+1-Heptyl-N-[2-(2-hydroxyethylamino)ethyl]-4-triazolecarboxamide,Fatty acid derivatives
+1-Hexanol,Fatty acid derivatives
+1-Hydroxy-2-butanone,Ketones
+1-Methoxy-1-phenylpropan-2-one,Benzenoids
+1-methyl-1H-imidazole-5-carbaldehyde,Others
+1-Octen-3-ol,Fatty acid derivatives
+1-Pentanol,GLVs
+1-Penten-3-Ol,GLVs
+1-Penten-3-one,Ketones
+1-Pentyl-1H-imidazole,Others
+1-Tetradecanol,Fatty acid derivatives
+1-Tridecene,Alkane
+1-Undecanol,Fatty acid derivatives
+"1,1-Dimethoxy-3-(4-nitrophenyl)propan-2-one",Benzenoids
+"1,1-Dimethyl-2-(2-methyl-1-propenyl)cyclopropane",Others
+"1,1-Dimethyl-2-(2-methyl-2-propenyl)cyclopropane",Others
+"1,1'-Bicyclopentene",Others
+"1,2-Dimethoxy-4-(2-fluoro-2-propenyl)benzene",Benzenoids
+"1,2-Oxaborole, 2,3,4-triethyl-2,5-dihydro-5,5-dimethyl-",Others
+"1,3-Di-tert-butylbenzene",Benzenoids
+"1,4-Cyclohexadiene-1-methanol, 4-(1-methylethyl)-",Others
+"1,4-Diphenyl-3-buten-2-ol",Others
+"1,7-Dimethyl-1H-pyrrolotetrazole",Others
+"1,8-Cineole",Others
+10-Methoxydec-8-enoic acid,Fatty acid derivatives
+10-Methoxydec-8-yn-7-one,Others
+"11-Hexadecenoic acid, methyl ester",Fatty acid derivatives
+16-Methylheptadecanoic Acid,Fatty acid derivatives
+"1H-Inden-1-one, 2,3,3a,4,5,7a-hexahydro-6-methoxy-7a-methyl-, cis-",Ketones
+2-(1-Methylethylidene)cyclohexanone,Ketones
+"2-(1,3-Dioxolan-2-yl)phenol",Benzenoids
+"2-Allyl-1,3-cyclopentanedione",Ketones
+2-Amino-3-pentanone,Ketones
+"2-Butanamine, N-ethyl-",GLVs
+2-Cyano-2-methyl-1-cyclobutanol,Fatty acid derivatives
+2-Cycloocten-1-ol,GLVs
+2-Ethyl-3-methylmaleimide,Others
+2-Ethylfuran,Others
+2-Ethylhexanol,Fatty acid derivatives
+2-Ethylpyridine,Others
+2-Ethylthiophene,Others
+2-Heptanone,Ketones
+2-Heptenal,GLVs
+"2-Heptenal, (Z)-",GLVs
+"2-Heptene, (2Z)-",Others
+2-Hydroxy-3-pentanone,Ketones
+"2-methoxy benzene-1,4-diamine",Others
+2-Methoxy-3-(1-methylpropyl)pyrazine,Others
+"2-methyl-1,3-diphenyl-2-(p-tolylsulfoxo)aziridine",Benzenoids
+2-Methylbutanal,GLVs
+2-Methylcyclobutan-1-ol,GLVs
+2-Methylfuran,Others
+2-Methylpyridine,Others
+2-Methyltetrahydrothiophene,Others
+"2-Octen-1-ol, (2E)-",Fatty acid derivatives
+2-Pentenal,GLVs
+2-Pentylfuran,Others
+2-Phenylethanol,Benzenoids
+2-Propenal,GLVs
+2-Propylfuran,Others
+2-t-Butyl-4-isopropyl-5-methylphenol,Benzenoids
+2-Undecenal,GLVs
+"2,2-Difluoro-3,3-dimethylbutane",Alkane
+"2,3-Dihydro-4-methylfuran",Others
+"2,3-Dihydro-5-methyl-1,4-dioxin",Others
+"2,3-Hexanedione",Ketones
+"2,3-Octanedione",Ketones
+"2,4-Dimethyl-1-heptene",Others
+"2,4-Heptadienal",GLVs
+"2,4-Hexadienal",GLVs
+"2,4-Nonadienal",GLVs
+"2,5-Dimethylcyclohexan-1-ol",GLVs
+"2,5-Dioxotetrahydro-3-furanyl acetate",Fatty acid derivatives
+"2,6-Nonadienal",GLVs
+"2,6,10-Trimethyltridecane",Sesquiterpenoids
+"2,6,6-Trimethyl-2-cyclohexen-1-one",Ketones
+2.6-Dimethyl-4-nitrosophenol,Others
+2'-Nitroacetophenone,Ketones
+"2(3H)-Furanone, 5-ethyl-",Others
+"2(3H)-Furanone, dihydro-4-methyl-5-pentyl-",Others
+"3-(N-Benzyl-N-methoxycarbonylamido)-4-phenyl-1,1,1-trifluoro-2-butanone",Others
+3-Carbamoyl phtalide,Others
+3-Carene,Monoterpenoids
+3-Ethoxypentane,Others
+3-Ethylthiophene,Others
+"3-Formyl-N-methyl-9-[phenylethynyl]dibenzo[2,3-a : 5,6-a'] (1,4)-thiazine",Others
+3-Hydroxy-beta-ionone,Sesquiterpenoids
+3-Methyl-1-pentanol,GLVs
+"3-Methyl-1,6-heptadien-3-ol",GLVs
+3-Methyl-2-butanone,Ketones
+3-Methyl-2-buten-1-ol,GLVs
+"3-Methyl-2,4-nonanedione",Ketones
+3-Nonen-2-one,Ketones
+3-Octen-2-one,Ketones
+"3,5-Dimethyl-1,6-heptadiene",Others
+"3,5-Dimethylbutyrolactone",Others
+"4-Heptenal, (4E)-",GLVs
+4-Hydroxyhexenal,GLVs
+4-Methyl-1-penten-3-ol,GLVs
+"4-Methyl-2-nitrohexane-1,3-diol",Others
+4-Methyl-3-heptanone,Ketones
+4-Methyloctane,Alkane
+4-Methylpentanenitrile,Others
+4-Pentenenitrile,Others
+"4-Propyl-2,3-dihydrofuran",Others
+4-sec-Butylphenol,Benzenoids
+"4,4-Dimethoxybutanal",GLVs
+4'-Methoxyacetophenone,Ketones
+"4H-Pyrido[1,2-a]pyrimidine-3-carboxylic acid, 6-methyl-4-oxo-, ethyl ester",Others
+5-ethyl-2(5H)-furanone,Others
+5-Methylhexan-1-al,GLVs
+5-Methylhexanenitrile,Others
+"5,6-Epoxy-beta-ionone",Others
+"5,6,7,7a-Tetrahydro-4,4,7a-trimethyl-2(4h)-benzofuran",Others
+"5,7-Octadienoic acid",Fatty acid derivatives
+6-Methyl-5-hepten-2-ol,Fatty acid derivatives
+6-Methyl-5-hepten-2-one,Ketones
+"6,10-Dimethylundeca-5,9-Dien-2-One",Monoterpenoids
+"6,10,14-Trimethyl-2-pentadecanone",Sesquiterpenoids
+"6,6-bis(Trideuteriomethyl)-fulvene",Others
+"7,10,13-Hexadecatrienoic acid methyl ester",Fatty acid derivatives
+"7,10,13-Hexadecatrienoic acid, methyl ester",Fatty acid derivatives
+"7,9-Dimethoxy-4-oxo-4H-benzo[d]pyrrolo[3,2,1-ij]quinoline",Others
+9-Ethyl-9-borabicyclo[3.3.1]nonane,Others
+9-Hydroxyinalool,Monoterpenoids
+"9,12-Octadecadienoic Acid",Fatty acid derivatives
+"9,12,15-Octadecatrienoic acid, methyl ester, (9Z,12Z,15Z)-",Fatty acid derivatives
+Acetal,Others
+Acetic Acid,Fatty acid derivatives
+Acetophenone,Ketones
+Allyl isocyanate,Others
+Allyl Isothiocyanate,Others
+Alpha-Ionone,Sesquiterpenoids
+Arthole,Others
+Azelaic acid,Fatty acid derivatives
+Benzaldehyde,Benzenoids
+Benzaldehyde,Benzenoids
+"Benzene, (1,6-dimethyl-1,3,5-heptatrienyl-3-d)-",Benzenoids
+"Benzeneacetaldehyde, 2-methyl-",Benzenoids
+Benzenebutanenitrile,Benzenoids
+"Benzoic acid, 2-hydroxy-3-methyl-, methyl ester",Benzenoids
+"Benzoic acid, 2-methoxy-6-methyl-, methyl ester",Benzenoids
+"Benzyl 2,4-di-O-benzyl-3-methoxygyrophorate",Others
+Benzyl acetate,Benzenoids
+Benzyl Alcohol,Benzenoids
+Benzyl Benzoate,Benzenoids
+Benzyl isocyanate,Benzenoids
+Benzyl mercaptan,Benzenoids
+beta-Cyclocitral,Others
+beta-Ionone epoxide,Sesquiterpenoids
+beta-Ocimene,Monoterpenoids
+Beta-Santalol,Sesquiterpenoids
+Beta-Terpineol,Monoterpenoids
+Bicyclo[2.2.1]heptan-1-ol,Monoterpenoids
+"Bicyclo[2.2.1]heptane, 7,7-dimethyl-2-methylene-",Monoterpenoids
+Boropinol A,Others
+But-2-enal,GLVs
+Butanal,GLVs
+Butyl butyrate,Fatty acid derivatives
+Butyl isocyanate,Others
+"Carbonic acid, nonyl vinyl ester",Others
+cis-3-Hexenyl acetate,Fatty acid derivatives
+cis-beta-Ionone,Sesquiterpenoids
+cis-Linaloloxide,Monoterpenoids
+cis-Salvene,Others
+cis-Salvene,Others
+cis-Verbanone,Monoterpenoids
+Cyclohexanone,Ketones
+Cyclopentane,Alkane
+D-3-thujanol,Monoterpenoids
+decamethylcyclopentan,Others
+Decanal,GLVs
+Decanal,GLVs
+Decane,Alkane
+Decane,Alkane
+Decanenitrile,Others
+Decanoic Acid,Fatty acid derivatives
+Dibenzylhydroxylamine,Benzenoids
+Dichloronitromethane,Others
+Dicyclopentyl,Others
+Dicyclopropyl ketone,Ketones
+Diethyl Phthalate,Benzenoids
+"Dihydroactinidiolide, (+-)-",Others
+Diisopropylacetamide,Fatty acid derivatives
+"Dimethyl 5-(4-methylphenyl)-2,2-dioxo-1,3-dihydropyrrolo[1,2-c][1,3]thiazole-6,7-dicarboxylate",Others
+Dimethyl Azelate,Fatty acid derivatives
+Dimethyl tetrasulfide,Others
+Dodecane,Alkane
+"Dodecanoic acid, methyl ester",Fatty acid derivatives
+ent-Cleroindicin F,Others
+"Ethanone, 1-(2-aminophenyl)-, oxime",Benzenoids
+"Ethanone, 1-cyclopropyl-",Ketones
+"Ethene, 1-chloro-2-fluoro-, (1E)-",Others
+Ethyl 2-oxocyclohexanecarboxylate,Ketones
+Ethyl benzoate,Benzenoids
+Ethyl caprate,Fatty acid derivatives
+Ethyl Dodecanoate,Fatty acid derivatives
+Ethyl ketone,Ketones
+Ethyl octanoate,Fatty acid derivatives
+Geraniol,Monoterpenoids
+Geranylacetone,Monoterpenoids
+GL2 (Geranyl dimeric lactone isomer),Monoterpenoids
+GL2E4 (Geranyl dimeric lactone tetraepoxide),Monoterpenoids
+Glycine,Fatty acid derivatives
+Gnaphaliin,Benzenoids
+Hept-5-en-3-ol,GLVs
+"Heptadecanoic acid, methyl ester",Fatty acid derivatives
+Heptanal,GLVs
+Hexadecamethylheptasiloxane,Others
+Hexadecane,Alkane
+Hexadecane,Alkane
+"Hexanal, 4-methyl-",GLVs
+Hexane,Alkane
+Humulene,Sesquiterpenoids
+I2-Ionone,Sesquiterpenoids
+Isobutyric Acid,Fatty acid derivatives
+"Isooctanoic acid, methyl ester",Fatty acid derivatives
+Linalool,Monoterpenoids
+Linalool,Monoterpenoids
+"Linalool, oxide",Monoterpenoids
+m-Ethylbenzaldehyde,Benzenoids
+"Methane, oxybis-",Others
+"Methane, oxybis-",Others
+Methanethiol,Others
+Methyl 2-hydroxybutanoate,Fatty acid derivatives
+Methyl 2-methylbutyrate,Fatty acid derivatives
+Methyl 3-phenylpropionate,Fatty acid derivatives
+"Methyl 3,5-Dimethoxybenzoate",Benzenoids
+Methyl 4-(deuteriomethyl)benzoate,Benzenoids
+Methyl 9-oxononanoate,GLVs
+Methyl Acetate,Fatty acid derivatives
+Methyl anisate,Benzenoids
+Methyl benzoate,Benzenoids
+Methyl butyrate,Fatty acid derivatives
+Methyl Ethyl Ketone,Ketones
+Methyl hexanoate,Fatty acid derivatives
+Methyl isobutyrate,Fatty acid derivatives
+Methyl Laurate,Fatty acid derivatives
+Methyl margarate,Fatty acid derivatives
+Methyl Myristate,Fatty acid derivatives
+methyl N-benzylcarbamate,Benzenoids
+Methyl nonanoate,Fatty acid derivatives
+Methyl Pentadecanoate,Fatty acid derivatives
+Methyl salicylate,Benzenoids
+Methyl thiocyanate,Others
+Methyl undecanoate,Fatty acid derivatives
+Myrcene,Monoterpenoids
+N-[3'-Benzylthiazolidin-2'-ylidene]-4-chlorobenzene-sulfonamide,Benzenoids
+N-Benzyl-2-deuteroallylamine,Benzenoids
+Neral,Monoterpenoids
+Non-1-en-3-one,Ketones
+Nonadecane,Alkane
+Nonanal,GLVs
+Nonanal,GLVs
+O-geranylconiferyl alcohol,Monoterpenoids
+Octanal,GLVs
+"Oxalic acid, allyl dodecyl ester",Fatty acid derivatives
+"Oxirane, methyl-, (S)-",Others
+"Oxirane, methyl-, polymer with oxirane, block",Others
+Oxycyte,Others
+P-Cresol,Benzenoids
+"p-Mentha-1(7),2-dien-8-ol",Monoterpenoids
+p-Xylene,Benzenoids
+Pentadecane,Alkane
+Pentadecane,Alkane
+Pentanal,GLVs
+"Phenol, 2,4-bis-(1,1-dimethylethyl), TMS",Benzenoids
+Salvianin,Others
+"Spiro[2.4]hept-4-ene, 1,1-dimethyl-",Others
+"sulcatol, (R)-",Fatty acid derivatives
+t-Butyl 2-methoxy-6-methylphenyl ketone,Benzenoids
+Terpin,Monoterpenoids
+Tetradecanal,Fatty acid derivatives
+Tetradecane,Alkane
+Tetradecane,Alkane
+tetrahydro geraniol,Diterpenoids
+tetrahydro geraniol,Diterpenoids
+Tetrahydrolinalool,Monoterpenoids
+"trans-2,cis-6-Nonadienal",GLVs
+trans-Isolimonene,Monoterpenoids
+trans-Raphasatin,Others
+Tridecane,Alkane
+Trifluoroacetyl-alpha-terpineol,Monoterpenoids
+Undecane,Alkane
