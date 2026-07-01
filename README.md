@@ -1,5 +1,8 @@
 # VOC–Pollinator Correlation Explorer
 
+> **Portfolio demonstration — synthetic data.** The VOC abundance measurements, pollinator-visit counts, and precomputed Spearman correlations shipped here are invented values generated to match the original study's schema — they represent no real plants, chemical measurements, or field observations. This is a portfolio piece, not a real dataset.
+
+
 An interactive [Shiny](https://shiny.posit.co/) application for exploring statistical associations between floral **volatile organic compounds (VOCs — i.e. scent chemistry)** and **insect-pollinator visitation** across wild and domesticated Brassicaceae crops. The app surfaces thousands of precomputed Spearman rank correlations (VOC × pollinator guild × observation period) with multiple-testing-corrected significance, and lets the user filter, rank, and visualize them — drilling from overall patterns down to individual chemical classes, plant species, domestication status, and single compounds. It is built around field data from 177 plots spanning three Brassicaceae taxa (*Raphanus*, *Sinapis*, *Brassica napus*) measured under wild vs. domesticated conditions.
 
 ## Live demo
